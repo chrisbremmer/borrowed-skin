@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "jam-borrowed-skin-e37678eb",
+  "title": "Borrowed Skin",
+  "platform": "gbc",
+  "status": "development",
+  "supportedHardware": [
+    "Game Boy Color",
+    "ModRetro Chromatic"
+  ],
+  "changelog": "CHANGELOG.md",
+  "documents": [
+    "README.md",
+    "TESTING.md",
+    "STATUS.md"
+  ],
+  "builds": [
+    {
+      "rom": "dist/development/jam-borrowed-skin-e37678eb-a.gbc",
+      "sha256": "e37678eba877262a4bf489248f4becdd750042e8f6fd650cb523e6cf94b9ea34",
+      "version": "0.1.0",
+      "channel": "development",
+      "tests": "Verified matching GBDK builds and controller replays in PyBoy and the Cabinet core."
+    }
+  ],
+  "genre": [
+    "Mask swapping action adventure"
+  ],
+  "description": "Keep a moth alive as an escape. Exchange places as Fang locks on, then cut your old position just as the charge reaches the pack.",
+  "controls": [
+    "D-pad move and aim",
+    "B mark nearest foe, B again swap",
+    "A slash or cut your shadow after swapping",
+    "A retry after defeat",
+    "Start replay after ending"
+  ],
+  "instructions": "Recover the mask maker's face from Fang in the northern Maw and bring it back east.",
+  "version": "0.1.0",
+  "screenshots": [
+    "cabinet/screenshots/01.png",
+    "cabinet/screenshots/02.png",
+    "cabinet/screenshots/03.png",
+    "cabinet/screenshots/04.png",
+    "cabinet/screenshots/05.png"
+  ],
+  "repository": "https://github.com/chrisbremmer/borrowed-skin",
+  "tags": [
+    "Game jam"
+  ],
+  "cover": "cabinet/cover.png"
+}
